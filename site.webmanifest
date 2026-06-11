@@ -1,0 +1,13 @@
+{
+  "name": "Tryst Hair Salon & Boutique",
+  "short_name": "Tryst",
+  "description": "Hair salon & boutique in Alpharetta, GA — cuts, color, styling and more since 2010.",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#1a2634",
+  "background_color": "#faf7f1",
+  "display": "browser",
+  "start_url": "/"
+}

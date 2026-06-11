@@ -1,0 +1,14 @@
+{
+  "name": "tryst-salon-site",
+  "version": "1.0.0",
+  "description": "Website for Tryst Hair Salon & Boutique — Alpharetta, GA",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve . -l 5173",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}
